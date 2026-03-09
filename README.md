@@ -1,14 +1,12 @@
 # Corporate Jargon Translator
 
-Ever feel like your inbox is a game of "Buzzword Bingo"? This Python tool cuts through the "synergy" and "blue-sky thinking" to tell you what is actually being said. 
-
 Using the **Gemini 2.5 Flash** model and an external BS generator API, this script translates complex corporate speak into plain, honest English.
 
 ---
 
 ### Features
 
-* **Manual Translation:** Input your own "circling back" or "low-hanging fruit" for an immediate reality check.
+* **Manual Translation:** Input your own favorite corporate jargon.
 * **Random Discovery:** Fetch random corporate jargon from an external API to practice your decoding skills.
 * **AI-Powered:** Leverages Large Language Models to provide context-aware, simplified translations.
 
